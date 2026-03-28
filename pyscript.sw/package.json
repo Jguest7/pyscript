@@ -12,7 +12,7 @@
     "license": "APACHE-2.0",
     "devDependencies": {
         "@rollup/plugin-node-resolve": "^15.1.0",
-        "@rollup/plugin-terser": "^0.4.3",
+        "@rollup/plugin-terser": "^1.0.0",
         "basic-toml": "^0.3.1",
         "rollup": "^3.27.0",
         "static-handler": "^0.4.2"
